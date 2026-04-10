@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ingreso de Usuario</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        legend {
+            font-size: 1.2em;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: whitesmoke
+        }
+        form {
+            background-color: #faf7b1;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        fieldset {
+            width: 100%;    
+            padding: 20px;
+            margin: 0;
+            background-color: rgb(251, 213, 219);
+            box-sizing: border-box; rgb(251, 213, 219);
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+        }     
+        input {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+        }   
+        button {
+             display: block;
+             margin: 15px auto;
+             padding: 10px 15px;
+             background-color: #4ca8af;
+             color: white;
+             border: 1px solid black;
+             cursor: pointer;
+             border-radius: 4px;
+        }   
+        button:hover {
+            background-color: #606211;
+        }  
+    </style>
+</head>
+<body>
+
+<h1>METODO POST</h1>
+
+<form action="pereda_recepcion.php" method="POST">
+<fieldset>
+    <legend>FORMULARIO DE DATOS PERSONALES</legend>
+    <label>Ingrese su nombre:</label><br>
+    <input type="text" name="Nombre" ><br><br>
+
+    <label>Ingrese su apellido:</label><br>
+    <input type="text" name="Apellido" ><br><br>
+
+    <label>Ingrese su edad:</label><br>
+    <input type="number" name="Edad" ><br><br>
+
+    <button type="submit">Procesar Información</button>
+</fieldset>
+</form>
+
+</body>
+</html>
